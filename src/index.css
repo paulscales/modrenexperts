@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #F5F5F3;
+  --bg-surface: #FAFAF8;
+  --bg-header: #FAFAF8;
+  --bg-dark: #0B1622;
+  --bg-dark-elevated: #122131;
+  --text-primary: #0B1622;
+  --text-secondary: #334155;
+  --text-muted: #475569;
+  --border-hairline: rgba(11, 22, 34, 0.1);
+  --border-dark-hairline: rgba(255, 255, 255, 0.12);
+  --accent-cobalt: #0284C7;
+  --accent-cobalt-hover: #0369A1;
+  --accent-deep-aqua: #0E7490;
+}
+
+@layer base {
+  html {
+    font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    scroll-behavior: smooth;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  /* Clean tabular numerals with normal open zeros (no dotted/slashed zeros) */
+  .font-mono-num {
+    font-family: 'Plus Jakarta Sans', 'DM Sans', sans-serif;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
